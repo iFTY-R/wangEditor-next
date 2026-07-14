@@ -1,5 +1,23 @@
 # Change Log
 
+## 6.0.0
+
+### Major Changes
+
+- 588b6d3: Redesign built-in video alignment as explicit block-media layout. Video nodes now use
+  `align: 'left' | 'center' | 'right'`, render and export through a responsive flex-based `<figure>`,
+  and expose dedicated alignment controls in the video hoverbar. Legacy `text-align` HTML remains
+  importable and is migrated to the new media alignment model.
+
+### Patch Changes
+
+- Updated dependencies [c9898cf]
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/core@1.9.6
+  - @wangeditor-next/video-module@4.0.0
+  - @wangeditor-next/basic-modules@3.1.0
+  - @wangeditor-next/upload-image-module@4.0.0
+
 ## 5.7.16
 
 ### Patch Changes

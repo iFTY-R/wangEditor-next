@@ -1,5 +1,12 @@
 # @wangeditor-next/demo-vue3
 
+## 0.0.23
+
+### Patch Changes
+
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/editor@6.0.0
+
 ## 0.0.22
 
 ### Patch Changes

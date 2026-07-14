@@ -1,5 +1,14 @@
 # @wangeditor-next/demo-yjs-react
 
+## 0.0.24
+
+### Patch Changes
+
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/editor@6.0.0
+  - @wangeditor-next/editor-for-react@3.0.0
+  - @wangeditor-next/yjs-for-react@3.0.0
+
 ## 0.0.23
 
 ### Patch Changes

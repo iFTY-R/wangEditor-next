@@ -1,5 +1,12 @@
 # @wangeditor-next/plugin-ctrl-enter
 
+## 3.0.0
+
+### Patch Changes
+
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/editor@6.0.0
+
 ## 2.0.16
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @wangeditor-next/plugin-markdown
 
+## 3.0.0
+
+### Patch Changes
+
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/editor@6.0.0
+
 ## 2.0.8
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @wangeditor-next/demo-yjs-vue3
 
+## 0.0.24
+
+### Patch Changes
+
+- Updated dependencies [588b6d3]
+  - @wangeditor-next/editor@6.0.0
+  - @wangeditor-next/yjs-for-vue@3.0.0
+
 ## 0.0.23
 
 ### Patch Changes
